@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_wire.cpp
  * @brief Timing and fault handling of the transaction machine against the model's wire: t3.5 gaps

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file fuzz_ascii_replies.cpp
  * @brief Fuzz target: arbitrary bytes are the reply to each of the ASCII commands, delivered in

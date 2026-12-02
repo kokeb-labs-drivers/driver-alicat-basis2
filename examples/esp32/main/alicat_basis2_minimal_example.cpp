@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file alicat_basis2_minimal_example.cpp
  * @brief The smallest ESP-IDF program: one instrument at its factory settings, poll the flow once a

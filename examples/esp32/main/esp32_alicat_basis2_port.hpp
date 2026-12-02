@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file esp32_alicat_basis2_port.hpp
  * @brief ESP-IDF port for the BASIS 2 driver: the UART driver for the line, `esp_timer` for the

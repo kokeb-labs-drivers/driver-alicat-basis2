@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_busy.cpp
  * @brief What `Busy` means and how long it lasts: the quarantine after an unsent request, a busy

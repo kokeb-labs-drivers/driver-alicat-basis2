@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-alicat-basis2 authors
 """Every API name the documentation cites in backticks must exist in `inc/` or `src/`.
 
 A name is "API" when it contains `::`, ends in `()` or is one CamelCase word. A cited name that no

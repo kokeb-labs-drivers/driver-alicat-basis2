@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_decode.cpp
  * @brief The reply decoders on their own: numbers, tokens, frames, plausibility, and the short

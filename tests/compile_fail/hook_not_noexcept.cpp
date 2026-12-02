@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file hook_not_noexcept.cpp
  * @brief Must NOT compile: a Write hook that is not noexcept breaks the port contract, so the port

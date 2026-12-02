@@ -19,3 +19,14 @@ version bump (a minor bump before 1.0).
   `FactoryRestore`), each behind a confirmation token; `Recover()` and the two scans.
 - Tests against an independent model instrument with fault injection, four fuzz targets and a corpus, compile-fail
   tests, a host example and ESP-IDF examples (minimal and RS-485 full).
+- Declares its hardware level in `driver.yml` (`hardware.level: H0`, host model only) and in the README badge; nothing
+  in this driver is verified on a chip.
+
+### Changed
+
+- Takes driver-template #45: `tools/preflight.sh --container` also runs the ESP32 example builds and the MISRA scan, and
+  the host tests accept the GCC 10 floor.
+- Builds and passes its tests with the declared compiler floor, GCC 10 and Clang 13 (`language.compilers`), as the
+  weekly floor job checks.
+- Byte and character conversions use `detail::BitCast`, which is `std::bit_cast` where the standard library has it and
+  the same-size integer conversion on GCC 10 and Clang 13.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_api_modbus.cpp
  * @brief Every API call over Modbus RTU against the independent register model.

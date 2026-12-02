@@ -23,6 +23,30 @@
 namespace alicat_basis2::detail {
 
 /**
+ * @brief The bits of one byte-sized value as another, `std::bit_cast` where the standard library
+ * has it.
+ * @details GCC 10 and Clang 13, the declared compiler floor, have no `std::bit_cast`; there the two
+ * types are integers of one size and the conversion is the modular one of the language (the bits
+ * are the same in two's complement), so the result is still usable in a constant expression.
+ * @tparam To The result type.
+ * @tparam From The argument type, as large as `To`.
+ * @param from The value.
+ * @return The value of the same bits as `To`.
+ */
+template <typename To, typename From>
+[[nodiscard]] constexpr To BitCast(const From& from) noexcept {
+  static_assert(sizeof(To) == sizeof(From), "the two types are of one size");
+#if (defined(__clang__) && (__clang_major__ < 14)) ||                                              \
+    (defined(__GNUC__) && !defined(__clang__) && (__GNUC__ < 11))
+  static_assert(std::is_integral_v<To> && std::is_integral_v<From>,
+                "the fallback converts integers");
+  return static_cast<To>(from);
+#else
+  return std::bit_cast<To>(from);
+#endif
+}
+
+/**
  * @brief Matches a port hook against exactly one signature, `R(Args...) noexcept`, as a member
  * function of `Port` (`const` or not) (KB-CPP20-006).
  *
@@ -166,7 +190,7 @@ template <std::size_t N>
 }
 /// The byte of a character (the bits, not a numeric reading of the character).
 [[nodiscard]] constexpr uint8_t ByteOf(char c) noexcept {
-  return std::bit_cast<uint8_t>(c);
+  return BitCast<uint8_t>(c);
 }
 /// Whether two characters are the same character: their bytes are compared, not their numerical
 /// values (MISRA C++:2023 Rule 7.0.3).
@@ -175,7 +199,7 @@ template <std::size_t N>
 }
 /// The character of a byte.
 [[nodiscard]] constexpr char CharOf(uint8_t byte) noexcept {
-  return std::bit_cast<char>(byte);
+  return BitCast<char>(byte);
 }
 /// Whether a byte is a printable ASCII character, 0x20 to 0x7E.
 [[nodiscard]] constexpr bool IsPrintableByte(uint8_t byte) noexcept {
