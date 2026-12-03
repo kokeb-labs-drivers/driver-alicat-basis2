@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_guarded.cpp
  * @brief The six commands that can strand an instrument: tokens, verification, StateUnknown,

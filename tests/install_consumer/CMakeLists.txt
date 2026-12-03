@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-alicat-basis2 authors
 # A project outside the source tree that uses only the installed package:
 # find_package(alicat_basis2) and alicat_basis2::alicat_basis2. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)

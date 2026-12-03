@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_bounds.cpp
  * @brief A shared line, a result nobody took, the wire value of a rounded setpoint, its reply

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_kconfig.cpp
  * @brief KconfigDefaults(): the defaults without Kconfig, and menuconfig values when they are set.

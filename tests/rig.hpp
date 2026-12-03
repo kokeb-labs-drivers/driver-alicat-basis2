@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file rig.hpp
  * @brief Small helpers shared by the host tests: a started rig, and a view of the recorded wire.

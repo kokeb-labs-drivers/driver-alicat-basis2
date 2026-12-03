@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file main.cpp
  * @brief The BASIS 2 driver on your PC: five short programs against a simulated instrument.

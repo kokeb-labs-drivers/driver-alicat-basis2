@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file config_invalid_constexpr.cpp
  * @brief Must NOT compile: a configuration that `Validate()` rejects fails the build when it is

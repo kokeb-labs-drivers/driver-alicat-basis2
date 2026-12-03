@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file fuzz_ascii_session.cpp
  * @brief Fuzz target: a random sequence of API calls over the ASCII protocol against the model,

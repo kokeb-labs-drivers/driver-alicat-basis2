@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_safety_kills.cpp
  * @brief Tests for the safety behaviours that a mutation run found unguarded: no repeat of a Modbus

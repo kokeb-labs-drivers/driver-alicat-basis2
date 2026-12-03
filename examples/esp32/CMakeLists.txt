@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-alicat-basis2 authors
 # =============================================================================
 # ALICAT_BASIS2 driver: ESP-IDF examples (ESP32-C6)
 # =============================================================================

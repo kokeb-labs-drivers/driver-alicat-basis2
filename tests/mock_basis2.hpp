@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file mock_basis2.hpp
  * @brief An independent model of an Alicat BASIS 2 instrument and of the serial wire it sits on.
@@ -29,6 +31,7 @@
 #include <vector>
 
 #include "alicat_basis2.hpp"
+#include "bit_cast_compat.hpp"
 
 namespace model {
 
@@ -39,11 +42,11 @@ inline constexpr std::string_view kLower = "abcdefghijklmnopqrstuvwxyz";
 inline constexpr std::string_view kDigits = "0123456789";
 /// The byte of a character.
 [[nodiscard]] constexpr uint8_t ByteOf(char c) noexcept {
-  return std::bit_cast<uint8_t>(c);
+  return kb_test_compat::BitCast<uint8_t>(c);
 }
 /// The character of a byte.
 [[nodiscard]] constexpr char CharOf(uint8_t b) noexcept {
-  return std::bit_cast<char>(b);
+  return kb_test_compat::BitCast<char>(b);
 }
 /// Whether two characters are the same.
 [[nodiscard]] constexpr bool SameChar(char a, char b) noexcept {

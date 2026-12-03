@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file request_direct_construction.cpp
  * @brief Must NOT compile: a `Request` comes only from the grammar's factory functions, so no code

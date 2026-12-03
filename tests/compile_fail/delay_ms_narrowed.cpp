@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file delay_ms_narrowed.cpp
  * @brief Must NOT compile: a DelayMs hook with a narrower parameter would truncate long waits, so

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_clock.cpp
  * @brief The 32-bit millisecond clock wraps every 49.7 days and every wait is an elapsed time:

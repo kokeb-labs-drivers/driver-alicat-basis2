@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_modbus_codec.cpp
  * @brief The Modbus RTU codec on its own: CRC vectors, exact request bytes, legality, response

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file alicat_basis2_full_example.cpp
  * @brief The full ESP-IDF program: scan the line, identify the instrument, use the unsaved setpoint

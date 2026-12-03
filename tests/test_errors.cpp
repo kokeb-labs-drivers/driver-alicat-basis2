@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_errors.cpp
  * @brief The `Error` enum follows the standard, every chip-specific value is returned by a real

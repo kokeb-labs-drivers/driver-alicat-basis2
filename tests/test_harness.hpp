@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-alicat-basis2 authors
 /**
  * @file test_harness.hpp
  * @brief A dependency-free test registry and check macros for the host tests.
@@ -8,6 +10,7 @@
 #ifndef ALICAT_BASIS2_TEST_HARNESS_HPP
 #define ALICAT_BASIS2_TEST_HARNESS_HPP
 
+#include "bit_cast_compat.hpp"
 #include <bit>
 #include <cstdint>
 #include <cstdio>
@@ -92,7 +95,7 @@ inline void ReportFailureValues(const char* file, int line, const char* what, lo
   do {                                                                                             \
     const char ut_ca = (a);                                                                        \
     const char ut_cb = (b);                                                                        \
-    if (std::bit_cast<uint8_t>(ut_ca) != std::bit_cast<uint8_t>(ut_cb)) {                          \
+    if (kb_test_compat::BitCast<uint8_t>(ut_ca) != kb_test_compat::BitCast<uint8_t>(ut_cb)) {      \
       ::ut::ReportFailure(                                                                         \
           __FILE__, __LINE__,                                                                      \
           (std::string(#a " == " #b ": '") + ut_ca + "' vs '" + ut_cb + "'").c_str());             \
