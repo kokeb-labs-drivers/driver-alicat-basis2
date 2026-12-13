@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file mock_basis2.hpp
  * @brief An independent model of an Alicat BASIS 2 instrument and of the serial wire it sits on.

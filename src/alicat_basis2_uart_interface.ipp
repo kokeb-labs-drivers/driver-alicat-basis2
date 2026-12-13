@@ -1,7 +1,7 @@
 /**
  * @file alicat_basis2_uart_interface.ipp
  * @brief The transaction machine of `Bus<Port>`, included by `alicat_basis2_uart_interface.hpp`.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Section numbers refer to the operating manual DOC-MANUAL-BASIS2 Rev 4 (printed pages "M p.N").
  */

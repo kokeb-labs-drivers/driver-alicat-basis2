@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_grammar.cpp
  * @brief The ASCII command table against the manual: golden bytes for every row, the independent

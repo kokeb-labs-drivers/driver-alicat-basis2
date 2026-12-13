@@ -2,7 +2,7 @@
  * @file alicat_basis2_ascii.hpp
  * @brief The ASCII grammar of "BASIS Protocol 2" (M pp.10 to 17): the command table, the encoder,
  * the independent wire validator and the pure reply decoders.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Wire form of a request: `<ID><TOKEN>[ <ARG>]<CR>`. Numbers are formatted in integer arithmetic

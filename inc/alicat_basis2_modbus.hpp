@@ -2,7 +2,7 @@
  * @file alicat_basis2_modbus.hpp
  * @brief The Modbus RTU codec (M pp.18 to 27): CRC-16, request builders, response parser and the
  * second wire validator.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Only functions 3 (read holding registers), 6 (write single) and 16 (write multiple) are ever

@@ -1,7 +1,7 @@
 /**
  * @file alicat_basis2.hpp
  * @brief ALICAT_BASIS2 driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `alicat_basis2::Basis2<Port>` drives one Alicat BASIS 2 mass flow meter (B series) or controller

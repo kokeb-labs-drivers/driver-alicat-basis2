@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file host_alicat_basis2_port.hpp
  * @brief The host port: the driver's serial hooks over a simulated BASIS 2 instrument, so the

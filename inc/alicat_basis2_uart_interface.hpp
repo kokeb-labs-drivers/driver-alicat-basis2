@@ -3,7 +3,7 @@
  * @file alicat_basis2_uart_interface.hpp
  * @brief The serial port of the ALICAT_BASIS2 driver: the CRTP base, the `UartPort` concept and `Bus<Port>`, the
  * transaction machine shared by every instrument on one serial line.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from `alicat_basis2::UartInterface<Self>`:

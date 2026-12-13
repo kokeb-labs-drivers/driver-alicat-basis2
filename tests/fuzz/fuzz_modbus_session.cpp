@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file fuzz_modbus_session.cpp
  * @brief Fuzz target: a random sequence of API calls over Modbus RTU against the register model,
