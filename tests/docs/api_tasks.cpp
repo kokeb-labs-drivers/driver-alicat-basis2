@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file api_tasks.cpp
  * @brief The API guide's examples, compiled by the host build (never run).

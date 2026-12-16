@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file not_a_port.cpp
  * @brief Must NOT compile: the bus is constrained by the port concept.

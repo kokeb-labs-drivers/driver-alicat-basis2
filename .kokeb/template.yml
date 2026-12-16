@@ -12,7 +12,7 @@ description: "C++20 driver for the Alicat BASIS 2 gas mass flow meters and contr
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-alicat-basis2"
-author: "The driver-alicat-basis2 authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: "https://documents.alicat.com/manuals/DOC-MANUAL-BASIS2.pdf"
 platforms: [host, esp32]

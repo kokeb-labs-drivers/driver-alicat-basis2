@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file fuzz_common.hpp
  * @brief Shared parts of the four fuzz targets: the input reader, the call table, and the invariant

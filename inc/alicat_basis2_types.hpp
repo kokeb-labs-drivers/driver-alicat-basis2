@@ -2,7 +2,7 @@
  * @file alicat_basis2_types.hpp
  * @brief Public types of the ALICAT_BASIS2 driver: errors, `Result<T>`, configuration, enumerations
  * and the values an instrument reports.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is plain data with no platform dependency. "M p.N" cites the printed page of the

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_api_ascii.cpp
  * @brief Every API call over the ASCII protocol against the independent model, for a controller and

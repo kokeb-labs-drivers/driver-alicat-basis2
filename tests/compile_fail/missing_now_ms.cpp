@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-alicat-basis2 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file missing_now_ms.cpp
  * @brief Must NOT compile: every wait of the driver is measured on the port's `NowMs()`, so a port

@@ -1,7 +1,7 @@
 /**
  * @file alicat_basis2.ipp
  * @brief ALICAT_BASIS2 driver implementation, included by `alicat_basis2.hpp`.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * "M p.N" cites the printed page of the operating manual DOC-MANUAL-BASIS2 Rev 4.
  */

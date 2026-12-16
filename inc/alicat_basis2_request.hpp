@@ -2,7 +2,7 @@
  * @file alicat_basis2_request.hpp
  * @brief `Request` and `Reply`: the only things the driver puts on and takes off the wire, and the
  * timing formulas that size every wait.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * A `Request` can be made only by the factories of `alicat_basis2_ascii.hpp` and

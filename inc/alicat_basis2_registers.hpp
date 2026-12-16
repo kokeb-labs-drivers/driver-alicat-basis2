@@ -2,7 +2,7 @@
  * @file alicat_basis2_registers.hpp
  * @brief ALICAT_BASIS2 Modbus register map, magic values, firmware gates and unit tables (M pp.18
  * to 27, p.31).
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Registers are 16 bits, big-endian on the wire. A firmware value is `256a + 16b + c` (register

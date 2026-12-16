@@ -2,7 +2,7 @@
  * @file alicat_basis2_detail.hpp
  * @brief Compile-time helpers of the ALICAT_BASIS2 driver: exact hook
  * matching, typed register fields and enumeration checks.
- * @copyright Copyright (c) 2026 The driver-alicat-basis2 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is `constexpr` or used only in unevaluated operands, so it adds no code to the
