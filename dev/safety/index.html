@@ -1264,7 +1264,9 @@ cannot be called by accident: each takes a token whose type names the consequenc
 switch-off (<code>SetSetpoint(0.0)</code> and <code>CloseValve()</code>), which is still sent with the settings the driver holds and returns
 its own result. After an unconfirmed <code>@=</code>, baud change or <code>FACTORY RESTORE</code> that switch-off tries, in this order, the
 held setting, the setting the driver was changing to, and the factory defaults, adopts the first one that answers, and
-puts the held setting back when none does; a valve is never left open for doubt. <code>Begin()</code> does not end the doubt: it
+puts the held setting back when none does; a valve is never left open for doubt. A setting that would put the same
+frame on the wire as one already tried is skipped: a Modbus frame carries no unit ID and an ASCII line no
+address. <code>Begin()</code> does not end the doubt: it
 refuses while the state is unknown. <code>Recover()</code> polls the configured ID or address first, and after an unconfirmed
 baud change or factory restore it also tries the other speed (the one the driver was changing to, or 38400). Only when
 the bus declares a single instrument (<code>Bus::DeviceCount()</code> is one) does it scan the unit IDs <code>A</code> to <code>Z</code> over ASCII or
