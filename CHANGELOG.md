@@ -6,6 +6,12 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Breaking
+
+- A `DelayMs()`, `SetBaud()` or `Log()` hook with the wrong parameters is a compile error. It was taken for a
+  missing hook and never called. A port with such a member under a hook's name must correct its signature or rename
+  it.
+
 ### Fixed
 
 - A switch-off in doubt sent the same frame up to five times when the other settings differed only in a field the
