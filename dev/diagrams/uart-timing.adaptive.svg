@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="664" viewBox="0 0 640 664" role="img" aria-labelledby="uart-timing-title uart-timing-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="664" viewBox="0 0 640 664" role="img" aria-labelledby="uart-timing-title uart-timing-desc" font-family="'IBM Plex Sans', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
 <title id="uart-timing-title">UART character</title>
 <desc id="uart-timing-desc">One serial character of the BASIS 2 at its factory settings: a start bit, eight data bits least significant first and one stop bit with no parity, at 38400 bit/s unless the baud rate was changed.</desc>
 <style>
-.fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;}
-@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;}}
-:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;}
-:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;}
+.fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;}
+@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;}}
+:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;}
+:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;}
 .fk-f-blue-strong{fill:var(--fk-blue-strong)}.fk-s-blue-strong{stroke:var(--fk-blue-strong)}
 .fk-f-blue-text{fill:var(--fk-blue-text)}.fk-s-blue-text{stroke:var(--fk-blue-text)}
 .fk-f-blue-tint{fill:var(--fk-blue-tint)}.fk-s-blue-tint{stroke:var(--fk-blue-tint)}
@@ -64,7 +64,7 @@
 <text x="186.8" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">start</text>
 <text x="364.8" y="175.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">8 data bits, no parity</text>
 <text x="542.7" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">stop</text>
-<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">TX</text>
+<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">TX</text>
 <text x="226.4" y="255.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">D0</text>
 <text x="265.9" y="255.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">D1</text>
 <text x="305.5" y="255.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">D2</text>
@@ -74,16 +74,16 @@
 <text x="463.6" y="255.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">D6</text>
 <text x="503.2" y="255.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">D7</text>
 <text x="32" y="299.3" font-size="17" font-weight="700" class="fk-f-ink">Timing values</text>
-<text x="32" y="335.7" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
+<text x="32" y="335.7" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
 <text x="608" y="335.7" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 38400 bit/s</text>
 <text x="32" y="355.9" font-size="15" class="fk-f-ink2">Bit rate at the factory setting</text>
 <text x="32" y="376.1" font-size="14" class="fk-f-muted">Datasheet Alicat ASCII Serial Communication, Establishing Communication, p. 10</text>
-<text x="32" y="408.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
+<text x="32" y="408.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
 <text x="608" y="408.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 4800 · max 115200 bit/s</text>
 <text x="32" y="428.8" font-size="15" class="fk-f-ink2">Bit rates the NCB command sets (4800, 9600, 19200, 38400, 57600,</text>
 <text x="32" y="449.8" font-size="15" class="fk-f-ink2">115200)</text>
 <text x="32" y="469.9" font-size="14" class="fk-f-muted">Datasheet Serial Baud Rate, p. 17</text>
-<text x="32" y="502.4" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">stop</text>
+<text x="32" y="502.4" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">stop</text>
 <text x="608" y="502.4" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 1 bit</text>
 <text x="32" y="522.7" font-size="15" class="fk-f-ink2">Stop bits</text>
 <text x="32" y="542.8" font-size="14" class="fk-f-muted">Datasheet Alicat ASCII Serial Communication, Establishing Communication, p. 10</text>
