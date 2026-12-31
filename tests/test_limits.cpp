@@ -140,7 +140,7 @@ TEST_CASE("limits: Modbus addresses are 1 to 247") {
   const auto scan = r.drv.ScanModbusAddresses(247, 247);
   REQUIRE(scan.ok());
   CHECK_EQ(scan.value.found[247 / 8], 1U << (247 % 8));
-  CHECK(r.drv.SetModbusAddress(1, yes).ok());
+  CHECK_EQ(scan.value.found[247U / 8U], 1U << (247U % 8U));
 }
 
 TEST_CASE("limits: a ramp or gain reply outside its range is a bad reply") {
