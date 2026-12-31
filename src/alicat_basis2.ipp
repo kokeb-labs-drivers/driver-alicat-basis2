@@ -1095,7 +1095,7 @@ template <UartPort Port>
 bool Basis2<Port>::repeatsSetting(std::span<const detail::Alternatives> earlier,
                                   const detail::Alternatives& at) const noexcept {
   const detail::Alternatives next = onWire(at);
-  const auto same = [&](const detail::Alternatives& other) noexcept {
+  const auto same = [this, &next](const detail::Alternatives& other) noexcept {
     const detail::Alternatives sent = onWire(other);
     return detail::SameChar(sent.id, next.id) && (sent.address == next.address) &&
            (sent.baud == next.baud);
