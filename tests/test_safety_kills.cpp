@@ -790,3 +790,68 @@ TEST_CASE("kill: reads and scans are refused in doubt, ResumeControl needs a val
   CHECK_EQ(E(q.drv.ResumeControl().error), E(Error::NotInitialized));
   CHECK_EQ(q.inst.writes.size(), m);
 }
+
+namespace {
+/// The frames a switch-off in doubt puts on the wire when the instrument answers none of them.
+template <typename R>
+std::size_t UnansweredSwitchOffWrites(R& r) {
+  static_cast<void>(r.drv.FactoryRestore(alicat_basis2::ConfirmFactoryRestore{}));
+  CHECK(r.drv.IsStateUnknown());
+  r.inst.Advance(5'000'000);
+  r.inst.faults = model::Faults{};
+  r.inst.faults.count = 100;
+  r.inst.faults.drop = true;
+  const std::size_t n = r.inst.writes.size();
+  const uint64_t start_us = r.inst.now_us;
+  CHECK(!r.drv.SetSetpoint(0.0).ok());
+  CHECK(r.inst.now_us - start_us <= 10'000'000U); // I9
+  return r.inst.writes.size() - n;
+}
+} // namespace
+
+TEST_CASE("switch-off in doubt: a setting that sends the same frame is tried once (Modbus)") {
+  // Address 1 and 19200 baud: after a factory restore only the speed can differ on the wire.
+  alicat_basis2::Config c = model::ModbusConfig();
+  c.baud = 19200;
+  model::FullRig r(c);
+  r.inst.baud = 19200;
+  r.inst.port_baud = 19200;
+  REQUIRE(Start(r));
+  CHECK_EQ(UnansweredSwitchOffWrites(r), 2U);
+}
+
+TEST_CASE("switch-off in doubt: each setting that differs on the wire is tried (Modbus)") {
+  alicat_basis2::Config c = model::ModbusConfig();
+  c.modbus_address = 7;
+  c.baud = 19200;
+  model::FullRig r(c);
+  r.inst.modbus_address = 7;
+  r.inst.baud = 19200;
+  r.inst.port_baud = 19200;
+  REQUIRE(Start(r));
+  // Held, address 1, 38400 baud, and both factory values.
+  CHECK_EQ(UnansweredSwitchOffWrites(r), 4U);
+}
+
+TEST_CASE("switch-off in doubt: four unanswered tries at the slowest speed end in ten seconds") {
+  alicat_basis2::Config c = model::ModbusConfig();
+  c.modbus_address = 7;
+  c.baud = 4800;
+  model::FullRig r(c);
+  r.inst.modbus_address = 7;
+  r.inst.baud = 4800;
+  r.inst.port_baud = 4800;
+  REQUIRE(Start(r));
+  CHECK_EQ(UnansweredSwitchOffWrites(r), 4U);
+}
+
+TEST_CASE("switch-off in doubt: a setting that sends the same frame is tried once (ASCII)") {
+  // Unit A and 19200 baud: the Modbus address is in no ASCII frame.
+  alicat_basis2::Config c{};
+  c.baud = 19200;
+  model::FullRig r(c);
+  r.inst.baud = 19200;
+  r.inst.port_baud = 19200;
+  REQUIRE(Start(r));
+  CHECK_EQ(UnansweredSwitchOffWrites(r), 2U);
+}

@@ -37,6 +37,7 @@ ctest --test-dir build --output-on-failure
 | [`tests/test_modbus_codec.cpp`](../tests/test_modbus_codec.cpp) | CRC-16, frame building, the legality check, reply lengths and exception frames |
 | [`tests/test_wire.cpp`](../tests/test_wire.cpp) | The transaction machine: the gap, the deadlines, chunked and late replies, quarantine, stray bytes, clock wrap, hold-offs |
 | [`tests/test_guarded.cpp`](../tests/test_guarded.cpp) | The six guarded commands, every confirmation outcome, `StateUnknown` and `Recover()` |
+| [`tests/test_limits.cpp`](../tests/test_limits.cpp) | The first and last value each call takes, the calls that work before `Begin()`, malformed reply values, firmware text and sign conversions |
 | [`tests/test_safety_kills.cpp`](../tests/test_safety_kills.cpp) | Behaviours a mutation run found unguarded: no write repeat, slow-command wait, gas verification, `Recover()` refusals, the unknown-source rate limit, a switch-off in doubt (unit ID, baud, address, factory restore), the saved-setpoint limit after a lost reply, character and length boundaries, the forged-request refusal |
 | [`tests/check_doc_symbols.py`](../tests/check_doc_symbols.py) | Every API name a page cites in backticks exists in `inc/` or `src/` (CTest `alicat_basis2_doc_symbols`) |
 | [`tests/test_errors.cpp`](../tests/test_errors.cpp) | The base `Error` values are 0 to 9; every chip-specific value is returned by some call and has a name |

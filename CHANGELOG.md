@@ -6,6 +6,12 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Fixed
+
+- A switch-off in doubt sent the same frame up to five times when the other settings differed only in a field the
+  protocol does not carry, and then took longer than the ten seconds every call is bounded by. Each setting that
+  differs on the wire is now tried once.
+
 ### Added
 
 - BASIS 2 driver, first version: the Alicat BASIS 2 gas mass flow meters (B series) and controllers (BC series) over a

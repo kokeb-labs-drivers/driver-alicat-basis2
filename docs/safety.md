@@ -95,7 +95,9 @@ If a guarded command may have changed the line settings and the driver cannot co
 switch-off (`SetSetpoint(0.0)` and `CloseValve()`), which is still sent with the settings the driver holds and returns
 its own result. After an unconfirmed `@=`, baud change or `FACTORY RESTORE` that switch-off tries, in this order, the
 held setting, the setting the driver was changing to, and the factory defaults, adopts the first one that answers, and
-puts the held setting back when none does; a valve is never left open for doubt. `Begin()` does not end the doubt: it
+puts the held setting back when none does; a valve is never left open for doubt. A setting that would put the same
+frame on the wire as one already tried is skipped: a Modbus frame carries no unit ID and an ASCII line no
+address. `Begin()` does not end the doubt: it
 refuses while the state is unknown. `Recover()` polls the configured ID or address first, and after an unconfirmed
 baud change or factory restore it also tries the other speed (the one the driver was changing to, or 38400). Only when
 the bus declares a single instrument (`Bus::DeviceCount()` is one) does it scan the unit IDs `A` to `Z` over ASCII or

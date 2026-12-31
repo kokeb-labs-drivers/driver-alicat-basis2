@@ -1079,6 +1079,31 @@ Result<void> Basis2<Port>::offAt(bool setpoint, const detail::Alternatives& at,
 }
 
 template <UartPort Port>
+detail::Alternatives Basis2<Port>::onWire(const detail::Alternatives& at) const noexcept {
+  // A Modbus frame carries no unit ID and an ASCII line no address: two settings that differ only
+  // there send the same bytes at the same speed.
+  const bool modbus = config_.protocol == Protocol::ModbusRtu;
+  const char id = detail::SameChar(at.id, '\0') ? config_.unit_id : at.id;
+  const uint8_t address = (at.address != 0U) ? at.address : config_.modbus_address;
+  return {.id = modbus ? '\0' : id,
+          .address = modbus ? address : uint8_t{0},
+          .baud = (at.baud != 0U) ? at.baud : config_.baud,
+          .factory = false};
+}
+
+template <UartPort Port>
+bool Basis2<Port>::repeatsSetting(std::span<const detail::Alternatives> earlier,
+                                  const detail::Alternatives& at) const noexcept {
+  const detail::Alternatives next = onWire(at);
+  const auto same = [this, &next](const detail::Alternatives& other) noexcept {
+    const detail::Alternatives sent = onWire(other);
+    return detail::SameChar(sent.id, next.id) && (sent.address == next.address) &&
+           (sent.baud == next.baud);
+  };
+  return same(detail::Alternatives{}) || std::any_of(earlier.begin(), earlier.end(), same);
+}
+
+template <UartPort Port>
 Result<void> Basis2<Port>::offInDoubt(bool setpoint) noexcept {
   Result<void> r = offOnce(setpoint);
   if (r.ok() || !state_unknown_ || !detail::Retryable(r.error)) {
@@ -1100,10 +1125,11 @@ Result<void> Basis2<Port>::offInDoubt(bool setpoint) noexcept {
   // another speed at the held ID and address is tried there, and the held speed is always put back
   // (the neighbours stay at it), so no unverified unit and no other speed is ever adopted.
   const bool shared = bus_.DeviceCount() > 1U;
-  for (const detail::Alternatives& at : tries) {
+  for (std::size_t i = 0U; i < tries.size(); ++i) {
+    const detail::Alternatives& at = tries[i];
     const bool moves = (!detail::SameChar(at.id, '\0')) || (at.address != 0U);
-    const bool any = moves || (at.baud != 0U);
-    if (any && !(shared && moves)) {
+    // A setting already sent would only add its reply wait and quarantine to the call.
+    if (!(shared && moves) && !repeatsSetting(std::span{tries}.first(i), at)) {
       const Result<void> again = offAt(setpoint, at, !shared);
       if (again.ok()) {
         return again;

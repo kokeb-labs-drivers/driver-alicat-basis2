@@ -507,6 +507,9 @@ private:
   Result<void> writeSetpoint(int64_t milli) noexcept;
   Result<void> verifiedAfterWrite(int64_t milli) noexcept;
   [[nodiscard]] uint32_t setpointExtraMs() const noexcept;
+  [[nodiscard]] detail::Alternatives onWire(const detail::Alternatives& at) const noexcept;
+  [[nodiscard]] bool repeatsSetting(std::span<const detail::Alternatives> earlier,
+                                    const detail::Alternatives& at) const noexcept;
   Result<void> offOnce(bool setpoint) noexcept;
   Result<void> offInDoubt(bool setpoint) noexcept;
   Result<void> offAt(bool setpoint, const detail::Alternatives& at, bool adopt) noexcept;
