@@ -45,7 +45,9 @@ jobs:
       changed_only: ${{ github.event_name == 'pull_request' }}
       base_ref: ${{ github.event.pull_request.base.sha || '' }}
       # The leading spaces keep the values from being read as options by the mutation tool's argument parser.
-      cmake_args: " -DALICAT_BASIS2_BUILD_TESTS=ON"
+      # -O1 (no debug info): five busy-line tests are nearly all of the suite's time and run about ten times faster
+      # optimised; at -O0 a full run takes 3.5 hours a shard.
+      cmake_args: " -DALICAT_BASIS2_BUILD_TESTS=ON -DCMAKE_CXX_FLAGS_DEBUG=-O1"
       # Only the unit tests are built and run for each mutant. The rest of the suite (the second build at -O2, the
       # install, documentation and must-not-compile checks) takes most of the time and kills one or two in a hundred.
       build_target: alicat_basis2_host_tests
