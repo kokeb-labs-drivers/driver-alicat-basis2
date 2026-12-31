@@ -106,19 +106,22 @@ namespace detail {
 
 /// The port declares something called `DelayMs`.
 template <typename Port>
-concept DeclaresDelayMs = requires(Port& port) { port.DelayMs(std::uint32_t{1U}); };
+concept DeclaresDelayMs =
+    requires { &Port::DelayMs; } || requires(Port& port) { port.DelayMs(std::uint32_t{1U}); };
 /// The port sleeps: `void DelayMs(uint32_t ms) noexcept`.
 template <typename Port>
 concept HasDelayMs = requires { ExactHook<Port, void(uint32_t) noexcept>::Take(&Port::DelayMs); };
 /// The port declares something called `SetBaud`.
 template <typename Port>
-concept DeclaresSetBaud = requires(Port& port) { port.SetBaud(std::uint32_t{1U}); };
+concept DeclaresSetBaud =
+    requires { &Port::SetBaud; } || requires(Port& port) { port.SetBaud(std::uint32_t{1U}); };
 /// The port changes its speed: `bool SetBaud(uint32_t baud) noexcept`.
 template <typename Port>
 concept HasSetBaud = requires { ExactHook<Port, bool(uint32_t) noexcept>::Take(&Port::SetBaud); };
 /// The port declares something called `Log`.
 template <typename Port>
-concept DeclaresLog = requires(Port& port) { port.Log(LogLevel::Info, ""); };
+concept DeclaresLog =
+    requires { &Port::Log; } || requires(Port& port) { port.Log(LogLevel::Info, ""); };
 /// The port takes log lines: `void Log(LogLevel, const char* message) noexcept`.
 template <typename Port>
 concept HasLog =
