@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -1056,15 +1056,15 @@ optional pieces around it, and only <code>examples/&lt;platform&gt;/</code> hold
 <tbody>
 <tr>
 <td>Host (Linux, macOS, Windows)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/b0b2c4d8ea2710805bf3fdd5704f089d46ebe9cb/examples/host/host_alicat_basis2_port.hpp"><code>examples/host/host_alicat_basis2_port.hpp</code></a> (simulated instrument)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/b0b2c4d8ea2710805bf3fdd5704f089d46ebe9cb/examples/host/README.md"><code>examples/host/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/1be0c081e57290637c2475875966dc0926028259/examples/host/host_alicat_basis2_port.hpp"><code>examples/host/host_alicat_basis2_port.hpp</code></a> (simulated instrument)</td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/1be0c081e57290637c2475875966dc0926028259/examples/host/README.md"><code>examples/host/</code></a></td>
 <td>Plain CMake</td>
 <td>yes, run as a test</td>
 </tr>
 <tr>
 <td>ESP32 (ESP-IDF), UART with RS-485 half duplex</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/b0b2c4d8ea2710805bf3fdd5704f089d46ebe9cb/examples/esp32/main/esp32_alicat_basis2_port.hpp"><code>examples/esp32/main/esp32_alicat_basis2_port.hpp</code></a></td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/b0b2c4d8ea2710805bf3fdd5704f089d46ebe9cb/examples/esp32/README.md"><code>examples/esp32/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/1be0c081e57290637c2475875966dc0926028259/examples/esp32/main/esp32_alicat_basis2_port.hpp"><code>examples/esp32/main/esp32_alicat_basis2_port.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/1be0c081e57290637c2475875966dc0926028259/examples/esp32/README.md"><code>examples/esp32/</code></a></td>
 <td>Root <code>CMakeLists.txt</code> under <code>ESP_PLATFORM</code> (component)</td>
 <td>yes</td>
 </tr>
@@ -1083,7 +1083,7 @@ repository as a component (a repository scaffolded without the ESP32 platform ad
 template when it needs it). Zephyr modules, Arduino library manifests and PlatformIO manifests are added only when a
 product needs them, and an example is added only together with a CI job that builds it.</p>
 <h2 id="add-a-platform">Add a platform<a class="headerlink" href="#add-a-platform" title="Permanent link">&para;</a></h2>
-<p>The <a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/b0b2c4d8ea2710805bf3fdd5704f089d46ebe9cb/.claude/skills/add-port/SKILL.md"><code>add-port</code> skill</a> has
+<p>The <a href="https://github.com/kokeb-labs-drivers/driver-alicat-basis2/blob/1be0c081e57290637c2475875966dc0926028259/.claude/skills/add-port/SKILL.md"><code>add-port</code> skill</a> has
 the details per MCU. In short:</p>
 <ol>
 <li>Create <code>examples/&lt;platform&gt;/</code> with the port (<code>&lt;platform&gt;_alicat_basis2_port.hpp</code>), a small example program and a
