@@ -23,3 +23,7 @@ local:
     reason: "the project title is the product name (BASIS 2 Driver), not the repository name"
   - path: _config/mkdocs.yml
     reason: "the site title is the product name (BASIS 2 Driver), not the repository name"
+  - path: .github/workflows/ci-mutation.yml
+    reason: "the mutation run is a check of the CI gate at the standard level"
+  - path: .github/workflows/ci.yml
+    reason: "calls the mutation workflow and requires it in the gate"

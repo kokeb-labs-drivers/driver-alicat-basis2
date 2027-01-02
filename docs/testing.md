@@ -43,6 +43,8 @@ ctest --test-dir build --output-on-failure
 | [`tests/test_errors.cpp`](../tests/test_errors.cpp) | The base `Error` values are 0 to 9; every chip-specific value is returned by some call and has a name |
 | [`tests/test_version.cpp`](../tests/test_version.cpp) | The version getters follow the generated header (also against a 9.8.7 probe) |
 | [`tests/test_kconfig.cpp`](../tests/test_kconfig.cpp) | `KconfigDefaults()` with and without `CONFIG_` values |
+| [`tests/test_tables.cpp`](../tests/test_tables.cpp) | The command, register and unit tables against the manual, the enum numbers, the defaults and the timing |
+| [`tests/test_grammar_limits.cpp`](../tests/test_grammar_limits.cpp) | The first and last value the wire validators, reply parsers and configuration accept |
 | [`tests/compile_fail/`](../tests/compile_fail/guarded_without_token.cpp) | Code that must not compile, each for its `EXPECT:` diagnostic: a guarded call without its token, a request built by hand, a hook with the wrong signature, a port without `NowMs()`, a configuration that is invalid in a constant expression |
 | [`tests/fuzz/`](../tests/fuzz/fuzz_common.hpp) | The four fuzz targets; CTest replays their corpus (`alicat_basis2_fuzz_*_corpus`) |
 | [`tests/check_version_copy.cmake`](../tests/check_version_copy.cmake) | `_config/Doxyfile` carries the CMake version |
@@ -118,6 +120,7 @@ fails when a value is over the limits of this repository's assurance level, `hig
 | Line coverage | GCC 14 `--coverage -O0`, every CTest, gcovr 8.7 `--merge-lines` (a template's lines count once across its instances), `--exclude-unreachable-branches --exclude-throw-branches` | at least 85 % |
 | Branch coverage | same run | at least 75 % |
 | MC/DC | GCC `-fcondition-coverage`, same run | measured, not gated at `high` (100 % at `safety`) |
+| Mutation kill rate | ci-tools `ru-mutation`, generated one-edit mutants of `inc/` and `src/`, unit tests only; equivalents in `_config/mutation-equivalents.yml` | at least 80 % |
 | Sanitizers | Clang, `-fsanitize=address,undefined -fno-sanitize-recover=all`, every CTest | no report |
 | Fuzzing | libFuzzer with ASan and UBSan, 120 s per target | no broken promise |
 

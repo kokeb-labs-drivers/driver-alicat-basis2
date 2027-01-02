@@ -1,0 +1,52 @@
+---
+# Mutants that cannot change what the unit tests observe, each with its reason (ci-tools ru-mutation,
+# `equivalents_file`). An id that no longer matches a mutant fails the run: remove it with the code.
+equivalent:
+  - id: m-3a3285955e8e
+    reason: "alicat_basis2_detail.hpp:41 lcr-and: edits a static_assert in the branch compiled only by Clang before 14 or GCC before 11: the compilers the checks use do not see it"
+  - id: m-b32695f03dd6
+    reason: "alicat_basis2_detail.hpp:63 lcr-and: relaxes a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-74a4c7035d07
+    reason: "alicat_basis2_detail.hpp:121 const: edits the compile-time constraint of the register field template: every instantiation that still compiles is unchanged"
+  - id: m-85f0716ec71c
+    reason: "alicat_basis2_detail.hpp:121 const: edits the compile-time constraint of the register field template: every instantiation that still compiles is unchanged"
+  - id: m-a868ea5a8f18
+    reason: "alicat_basis2_detail.hpp:121 lcr-and: edits the compile-time constraint of the register field template: every instantiation that still compiles is unchanged"
+  - id: m-b6446654e143
+    reason: "alicat_basis2_detail.hpp:121 ror-lt: edits the compile-time constraint of the register field template: every instantiation that still compiles is unchanged"
+  - id: m-b718cd04d6e7
+    reason: "alicat_basis2_detail.hpp:121 lcr-and: edits the compile-time constraint of the register field template: every instantiation that still compiles is unchanged"
+  - id: m-f59faf452ee7
+    reason: "alicat_basis2_detail.hpp:121 ror-gt: edits the compile-time constraint of the register field template: every instantiation that still compiles is unchanged"
+  - id: m-0f044bcf1b9a
+    reason: "alicat_basis2_detail.hpp:122 aor-add: edits the compile-time constraint of the register field template: every instantiation that still compiles is unchanged"
+  - id: m-6e1fea018fca
+    reason: "alicat_basis2_detail.hpp:122 ror-le: edits the compile-time constraint of the register field template: every instantiation that still compiles is unchanged"
+  - id: m-566fd9294201
+    reason: "alicat_basis2_kconfig.hpp:48 ror-ge: edits a static_assert that still holds: no code is generated from it"
+  - id: m-bed467d7092d
+    reason: "alicat_basis2_kconfig.hpp:48 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-b9f5b35414d3
+    reason: "alicat_basis2_kconfig.hpp:49 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-fe7344d7f16f
+    reason: "alicat_basis2_kconfig.hpp:49 ror-le: edits a static_assert that still holds: no code is generated from it"
+  - id: m-3faf858e994f
+    reason: "alicat_basis2_kconfig.hpp:52 ror-ge: edits a static_assert that still holds: no code is generated from it"
+  - id: m-1c491df01e06
+    reason: "alicat_basis2_kconfig.hpp:53 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-ddb017d749c4
+    reason: "alicat_basis2_kconfig.hpp:53 ror-le: edits a static_assert that still holds: no code is generated from it"
+  - id: m-01d7028d3e5f
+    reason: "alicat_basis2_kconfig.hpp:55 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-6db38e04740b
+    reason: "alicat_basis2_kconfig.hpp:55 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-76f9c1e1267d
+    reason: "alicat_basis2_kconfig.hpp:55 ror-le: edits a static_assert that still holds: no code is generated from it"
+  - id: m-b4a85a7aa982
+    reason: "alicat_basis2_kconfig.hpp:55 ror-ge: edits a static_assert that still holds: no code is generated from it"
+  - id: m-ec6b149e99e5
+    reason: "alicat_basis2_kconfig.hpp:55 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-d54b97db7f7b
+    reason: "alicat_basis2_uart_interface.hpp:110 const: edits the value in an unevaluated requires-expression: only its type is used"
+  - id: m-7d41069a663f
+    reason: "alicat_basis2_uart_interface.hpp:117 const: edits the value in an unevaluated requires-expression: only its type is used"

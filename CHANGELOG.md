@@ -20,6 +20,9 @@ version bump (a minor bump before 1.0).
 
 ### Added
 
+- Tests of the command, register and unit tables and of the wire validators, reply parsers and configuration, limits
+  and edges. Mutation testing is now a check of the CI gate at the standard level (80 % kill rate); mutants that
+  cannot change behaviour are listed with their reason in `_config/mutation-equivalents.yml`.
 - BASIS 2 driver, first version: the Alicat BASIS 2 gas mass flow meters (B series) and controllers (BC series) over a
   serial line.
 - ASCII "BASIS Protocol 2" as the default protocol and Modbus RTU in full behind the same typed API
